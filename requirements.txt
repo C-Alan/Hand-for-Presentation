@@ -1,0 +1,14 @@
+# Dépendances Python pour Hand Control (Contrôle de Présentation par Gestes)
+# Python >= 3.8 recommandé (utilisation de dataclasses et time.perf_counter_ns)
+
+# Capture vidéo webcam, traitement d'image et affichage HUD (cv2)
+opencv-python>=4.5.0
+
+# Inférence HandLandmarker via l'API MediaPipe Tasks (mp.tasks.vision)
+mediapipe>=0.10.0
+
+# Manipulation de tableaux pour la conversion d'images BGR -> RGB
+numpy
+
+# Simulation des raccourcis clavier de présentation (Right, Left, F5, Escape)
+pyautogui>=0.9.54
